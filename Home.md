@@ -69,6 +69,8 @@ Get a list of all Jobs (GET HTTP request) - Returns a json dictionary containing
 
 The documentation for BananaFish API: http://docs.bananafish1.apiary.io/#
 
+![](https://github.com/steven1046/cs373-idb/blob/master/api.PNG)
+
 
 **Models**
 
@@ -88,6 +90,8 @@ Game_Platform: This is identical to the Game_Platform model except that it links
 Platform: This model contains information about a platform. Having this enum model allows us to save time when editing platforms, if needed, as well as space required for all platform information.
 
 UML Diagram
+
+![](https://github.com/steven1046/cs373-idb/blob/master/uml.PNG)
 
 Tests
 
