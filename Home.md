@@ -106,3 +106,15 @@ For the Genre and Platform models there are two types of tests. One makes sure t
 
 For the Game_Genre model tests ensure they can be created, added, and queried for. Tests also ensure that when creating a game_genre the game exists as well as the genre.
 For the Game_Platform model tests ensure they can be created, added, and queried for. Tests also ensure that when creating a game_platform the game exists as well as the platform.
+
+##Review of our website
+###What did we do well?
+BananaFish is a useful database for finding information about games, companies, and jobs. It gives the user a great way to research games and learn more about them before they buy them. It also allows them to find out what companies make these incredible video games and shows them jobs that they can apply for. We have a nice design across each tab on the website, created unit tests to test the models, and implemented search so the user can search our database in the future if it gets a lot larger.
+
+###What did we learn?
+We learned how to use API's, create a database, a front end website, how to test models, how to host a virtual machine on Rackspace, how to use Twitter Bootstrap, and AngularJS.
+
+###What can we do better?
+We could have added more graphics and crazy animations like some of the other projects, the most important takeaway from this project was to learn the technologies and how they all fit together.
+
+###What puzzles us?
