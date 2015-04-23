@@ -121,15 +121,15 @@ During our expedition, our get requests to the API's we were using stopped worki
 
 ##Critique of the Elementalists' Periodic Table Website
 
-###What did they do well?
+1. ###What did they do well?
 They have a really neat periodic table that is interactive on their home page. Clicking on a box takes you to that element's model page. At the bottom of each element, there is an embedded YouTube video showing the element in real life which is really cool since we don't interact with every element in every day life. 
 
 
-###What did we learn from their website?
+2. ###What did we learn from their website?
 They incorporated a search directly into their navigation bar. That is something that would have been useful for us to use too. Secondly, their about page is connected to each of the member's LinkedIn, Google Plus, and Instagram. Adding links to their LinkedIn profiles allows recruiters to see who did this work and may help their portfolios, however the Google Plus and Instagram are kind of unprofessional to add. 
 
-###What can they do better?
+3. ###What can they do better?
 Their use of another group's api (Fun Run) crashed when we viewed it. From our understanding, it is supposed to show a Google map of the U.S. where you can see different marathons. It would be neat if their map worked. Also, they had a tab that showed a timeline of all the elements. While impressive, it is a very long page. This should have been reduced to timelines of each element or timelines of each periodic group. They have a tab called "charts" that only has one pie chart of "liquid", "solid", and "gas." It isn't entirely intuitive what that chart is trying to show, so they could have a label above the chart and a description on how to use it.
 
-###What puzzles us about their website?
+4. ###What puzzles us about their website?
 As stated previously, their tab about "charts" is misleading because it only has one chart and has no labels stating what it is. Their Apiary and Github links are shoved all the way at the bottom of the page and in the corner, which is hard to find if you're trying to find their source code and API to use. 
