@@ -67,9 +67,6 @@ Returns a json dictionary containing a dictionary for each job with the company 
 
 The documentation for BananaFish API: http://docs.bananafish1.apiary.io/#
 
-![](https://github.com/steven1046/cs373-idb/blob/master/api.PNG)
-
-
 ##**Models**
 Our models are Company, Game, Job, Game_Genre, Game_Platform, Genre, and Platform. These models allow easy access to the tables’ data without having to worry about writing the most efficient sql queries ourselves. 
 
