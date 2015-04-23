@@ -107,7 +107,7 @@ For the Genre and Platform models there are two types of tests. One makes sure t
 For the Game_Genre model tests ensure they can be created, added, and queried for. Tests also ensure that when creating a game_genre the game exists as well as the genre.
 For the Game_Platform model tests ensure they can be created, added, and queried for. Tests also ensure that when creating a game_platform the game exists as well as the platform.
 
-##Review of our website
+##Critique of our website
 ###What did we do well?
 BananaFish is a useful database for finding information about games, companies, and jobs. It gives the user a great way to research games and learn more about them before they buy them. It also allows them to find out what companies make these incredible video games and shows them jobs that they can apply for. We have a nice design across each tab on the website, created unit tests to test the models, and implemented search so the user can search our database in the future if it gets a lot larger.
 
@@ -121,7 +121,7 @@ We could have added more graphics and crazy animations like some of the other pr
 During our expedition, our get requests to the API's we were using stopped working and that wasted a lot of time trying to restore it back to normal.
 
 
-##Review of the Elementalists' Periodic Table Project Website
+##Critique of the Elementalists' Periodic Table Website
 
 ###What did they do well?
 They have a really neat periodic table that is interactive on their home page. Clicking on a box takes you to that element's model page. At the bottom of each element, there is an embedded YouTube video showing the element in real life which is really cool since we don't interact with every element in every day life. 
