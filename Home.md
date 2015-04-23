@@ -115,7 +115,7 @@ BananaFish is a useful database for finding information about games, companies, 
 We learned how to use API's, create a database, a front end website, how to test models, how to host a virtual machine on Rackspace, how to use Twitter Bootstrap, and AngularJS.
 
 ###What can we do better?
-We could have added more graphics and crazy animations like some of the other projects, the most important takeaway from this project was to learn the technologies and how they all fit together.
+We could have added more graphics and crazy animations like some of the other projects, but the most important takeaway from this project was to learn the technologies and how they all fit together so that we can use them in real life and have a head start.
 
 ###What puzzles us?
 During our expedition, our get requests to the API's we were using stopped working and that wasted a lot of time trying to restore it back to normal.
