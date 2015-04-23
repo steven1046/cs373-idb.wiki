@@ -106,16 +106,16 @@ For the Game_Genre model tests ensure they can be created, added, and queried fo
 For the Game_Platform model tests ensure they can be created, added, and queried for. Tests also ensure that when creating a game_platform the game exists as well as the platform.
 
 ##Critique of our website
-###What did we do well?
+1. ###What did we do well?
 BananaFish is a useful database for finding information about games, companies, and jobs. It gives the user a great way to research games and learn more about them before they buy them. It also allows them to find out what companies make these incredible video games and shows them jobs that they can apply for. We have a nice design across each tab on the website, created unit tests to test the models, and implemented search so the user can search our database in the future if it gets a lot larger.
 
-###What did we learn?
+2. ###What did we learn?
 We learned how to use API's, create a database, a front end website, how to test models, how to host a virtual machine on Rackspace, how to use Twitter Bootstrap, and AngularJS.
 
-###What can we do better?
+3. ###What can we do better?
 We could have added more graphics and crazy animations like some of the other projects, but the most important takeaway from this project was to learn the technologies and how they all fit together so that we can use them in real life and have a head start.
 
-###What puzzles us?
+4. ###What puzzles us?
 During our expedition, our get requests to the API's we were using stopped working and that wasted a lot of time trying to restore it back to normal.
 
 
