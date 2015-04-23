@@ -8,8 +8,7 @@
 
 
 ##**Introduction**
-
-BananaFish is a Gaming database used to find relevant information pertaining to the gaming industry. It focuses on three pillars: games, companies that create games, and jobs in the gaming industry. All of these pillars relate to each other in some way.
+   BananaFish is a Gaming database used to find relevant information pertaining to the gaming industry. It focuses on three pillars: games, companies that create games, and jobs in the gaming industry. All of these pillars relate to each other in some way.
 
 
 ##**Problem** 
@@ -20,13 +19,13 @@ Our goal is to create a friendly user experience for gamers that allows them to 
 
 ##**Design**
 
-##**Technologies**
+###Technologies
 Multiple technologies were used to build BananaFish, many of them being new to most of the developers involved. It was a good learning experience for us that didn’t know what some of the technologies were.
 
-##**Back-end**
+###Back-end
 BananaFish is hosted on a Rackspace virtual machine on an Ubuntu Operating System. We used PostgreSQL as our database, and used Flask models to represent the three pillars.
 
-##**Front-end**
+###Front-end
 The BananaFish website is written using HTML, while also using Twitter Bootstrap and AngularJS to style the website to have a consistent theme across each pillar. The website is organized into three pillars: individual games, game companies, and jobs with those companies.
 
 
@@ -34,28 +33,33 @@ The BananaFish website is written using HTML, while also using Twitter Bootstrap
 We provide an API for our database so that we and others can have an easy way to access and update information on our server. For each of the entities: Game, Platform, Company, Genre, and Jobs, we provide an API to create an entry using the POST HTTP protocol. We also provide get and get all using the GET HTTP protocol. Using the GET call, one can obtain all the information about one entry for an entity or they can obtain all of the entries for an entity.
 
 ##**Game API calls**
-Lookup a Game (GET HTTP request) - Get the game name, image, original release date, deck(a shortened summary), a full description, company id, and game id using game id as the required number parameter.
+* Lookup a Game (GET HTTP request)
+Get the game name, image, original release date, deck(a shortened summary), a full description, company id, and game id using game id as the required number parameter.
 
-Add a Game (POST HTTP request) -  Add a game to the database using the game name, game release date, game deck, game description, the company that created it, and the company id using required integer as a parameter. It returns a response with everything and the game id it creates.
+* Add a Game (POST HTTP request)
+Add a game to the database using the game name, game release date, game deck, game description, the company that created it, and the company id using required integer as a parameter. It returns a response with everything and the game id it creates.
 
-Get a list of all the Games (GET HTTP request) - Returns a json response containing a dictionary containing other dictionaries for each game with attributes being the same as looking up a single game.
+* Get a list of all the Games (GET HTTP request)
+Returns a json response containing a dictionary containing other dictionaries for each game with attributes being the same as looking up a single game.
 
 ##**Company API calls**
-Lookup a Company (GET HTTP request) - Returns a response with the company id, name, deck, description, image/logo, address, city, state, country, phone number, data founded, and website url using a required number parameter. 
+* Lookup a Company (GET HTTP request)
+Returns a response with the company id, name, deck, description, image/logo, address, city, state, country, phone number, data founded, and website url using a required number parameter. 
 
-###Add a Company (POST HTTP request) 
+* Add a Company (POST HTTP request) 
 Add a company to the database using the company name, deck, description, image/logo, address, city, state, country, phone number, data founded, and website url with a new company id number being the required number parameter.  It returns json along with a company id.
 
-###Get a list of all Companies (GET HTTP request) 
+* Get a list of all Companies (GET HTTP request) 
 Returns a JSON dictionary containing a dictionary for each company containing the company id, name, deck, description, company image/logo, address, city, state, country, phone number, data founded, and website url. 
 
 ##Job API calls
-Lookup a Job (GET HTTP request) - Returns a response with required number parameter of job id and company id to get the result of a company id, name, job id, position, description, location, and source url.
+* Lookup a Job (GET HTTP request)
+Returns a response with required number parameter of job id and company id to get the result of a company id, name, job id, position, description, location, and source url.
 
-###Add a Job (POST HTTP request) 
+* Add a Job (POST HTTP request) 
 Add a job to the database with a parameter of a company id and a job id while requesting company id, name, job position, description, location and url.  Returns json along with other job ids.
 
-###Get a list of all Jobs (GET HTTP request)
+* Get a list of all Jobs (GET HTTP request)
 Returns a json dictionary containing a dictionary for each job with the company id, name, job id, position, description, location and source url.
 
 
@@ -93,7 +97,6 @@ This model contains information about a platform. Having this enum model allows 
 ![](https://github.com/steven1046/cs373-idb/blob/master/uml.PNG)
 
 ##Tests
-
 Testing of the SQLAlchemy models uses a sqlite database. These tests confirm the desired behavior when creating new instances of the different models under varying conditions. Before each test the setup method is called. This creates a fresh tables and allows each test to be completely isolated from the others. After each test a call to teardown() is made. This resets the database contents and is another step in isolating the tests from one another. 
 
 For the Company model there are two types of tests. One type creates new model instances, adds them to the database, and confirms they can be queried for. Another type of test ensures that companies with duplicate company_ids can’t be inserted.
