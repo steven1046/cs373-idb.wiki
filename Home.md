@@ -118,3 +118,4 @@ We learned how to use API's, create a database, a front end website, how to test
 We could have added more graphics and crazy animations like some of the other projects, the most important takeaway from this project was to learn the technologies and how they all fit together.
 
 ###What puzzles us?
+During our expedition, our get requests to the API's we were using stopped working and that wasted a lot of time trying to restore it back to normal.
