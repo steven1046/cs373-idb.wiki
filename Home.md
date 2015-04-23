@@ -1,6 +1,5 @@
-
-***
 # **Banana-Fish: A Video Game Database**
+***
 
 ##**Group Members**
 * Ruben Baeza
