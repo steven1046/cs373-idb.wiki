@@ -148,5 +148,6 @@ After records containing text matching the search string exactly are found, mode
 
 Finally, models with text containing some of the terms are searched. Records obtained in this search phase will also include records obtained in the first and second phases, so these records are only added to the search results if they were not found in the first and second search. 
 
-
+###Search Results
+The search results is a json object with one member "results." "results" is set to a json array where the elements represent the models that contain text that matches or partially matches the user's search terms. Each element in this array will contain the members "context", "id", "name", "result_type", and "type". "context" is a string that shows where the search terms appear in the model's text. "id" is the id of the model. "name" is the name of the model. "result_type" species whether all or some of the search terms appear in the model. The possible values for this are "AND" and "OR". "type" is set to either "games", "companies", or "jobs". This is used to tell the front-end which resource to query on our api for more details on the model returned.
 
