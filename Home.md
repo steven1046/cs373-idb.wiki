@@ -142,6 +142,11 @@ Our site features a multi-word search that can search for text contained in the 
 A GET request to /api/v1/search/ will return the search results. This request takes a GET parameter "s". "s" is set the the search terms entered by the user. Leaving out "s" or failing to give it a value causes "results" in the response to be set to an empty list. The user's search terms are url encoded and "s" is set to this encoding.
 
 ###Search Implementation
+The Games, Companies, and Jobs models are first searched for text exactly matching the user's search string. The models are searched using postgres pattern matching using "ilike." Our search is case insensitive at the moment. 
+
+After records containing text matching the search string exactly are found, models are then searched for text containing all search terms, regardless of order. Pattern matching based on this criteria will also match against records obtained in the first search, so records in this second search are only added to search results if they were not found in the first search.
+
+Finally, models with text containing some of the terms are searched. Records obtained in this search phase will also include records obtained in the first and second phases, so these records are only added to the search results if they were not found in the first and second search. 
 
 
 
