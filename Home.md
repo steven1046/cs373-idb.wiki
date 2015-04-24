@@ -133,3 +133,15 @@ Their use of another group's api (Fun Run) crashed when we viewed it. From our u
 
 4. ###What puzzles us about their website?
 As stated previously, their tab about "charts" is misleading because it only has one chart and has no labels stating what it is. Their Apiary and Github links are shoved all the way at the bottom of the page and in the corner, which is hard to find if you're trying to find their source code and API to use. 
+
+##**Search**
+###Overview
+Our site features a multi-word search that can search for text contained in the Games, Companies, and Jobs models. For the Games models, search terms entered by the user can match against the name, deck (short description), and description of a game. For the Companies models a user's search terms can match against name, deck, and description of a company. Finally, concerning the Job models, search terms can be matched against the job title, description, location, and company.
+
+###Search Parameters
+A GET request to /api/v1/search/ will return the search results. This request takes a GET parameter "s". "s" is set the the search terms entered by the user. Leaving out "s" or failing to give it a value causes "results" in the response to be set to an empty list. The user's search terms are url encoded and "s" is set to this encoding.
+
+###Search Implementation
+
+
+
